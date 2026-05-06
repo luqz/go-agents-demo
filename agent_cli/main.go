@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"agents/protocol"
+	"go-agents-demo/protocol"
 )
 
 func main() {

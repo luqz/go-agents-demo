@@ -9,8 +9,8 @@ import (
 	"os/signal"
 	"strings"
 
-	"agents/llm"
-	"agents/protocol"
+	"go-agents-demo/llm"
+	"go-agents-demo/protocol"
 )
 
 type plannerState struct {

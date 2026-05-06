@@ -9,8 +9,8 @@ import (
 	"os/signal"
 	"time"
 
-	"agents/llm"
-	"agents/protocol"
+	"go-agents-demo/llm"
+	"go-agents-demo/protocol"
 )
 
 var priceDB = map[string]float64{
