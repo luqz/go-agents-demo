@@ -47,17 +47,15 @@ func main() {
 		ln.Close()
 	}()
 
-	for {
+		for {
 		conn, err := ln.Accept()
 		if err != nil {
-			select {
-			case <-quit:
+			if e, ok := err.(*net.OpError); ok && e.Err.Error() == "use of closed network connection" {
 				fmt.Println("\n[规划师] 退出。")
 				return
-			default:
-				log.Printf("[规划师] 接受连接失败: %v", err)
-				continue
 			}
+			log.Printf("[规划师] 接受连接失败: %v", err)
+			continue
 		}
 		fmt.Printf("[规划师] 采购顾问已连接 (%s)\n", conn.RemoteAddr())
 		go handleSession(conn, lc)

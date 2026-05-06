@@ -1,3 +1,26 @@
+# Compiled binaries
 /agent_cli/agent_cli
 /agent_planner/agent_planner
 /agent_consultant/agent_consultant
+
+# Go
+*.exe
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Temp
+/tmp/
