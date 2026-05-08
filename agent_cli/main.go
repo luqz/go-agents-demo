@@ -28,7 +28,7 @@ func main() {
 
 	conn, err := net.DialTimeout("tcp", *addr, 5*time.Second)
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "无法连接规划师 (%s): %v\n", *addr, err)
+		fmt.Fprintf(os.Stderr, "无法连接采购顾问 (%s): %v\n", *addr, err)
 		os.Exit(1)
 	}
 	defer conn.Close()
